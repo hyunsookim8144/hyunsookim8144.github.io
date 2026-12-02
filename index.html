@@ -1063,6 +1063,7 @@ function priceHTML(it){
       (it.off ? '<em>' + it.off + '% 할인</em>' : '') + '</div>';
   }
   if(it.url) return '<div class="price pending">가격·재고는 링크에서 확인</div>';
+  if(it.act) return '<div class="price pending">무료 · 바로 해보기</div>';
   return '<div class="price pending">' + (it.mins ? it.mins + ' 읽기' : '무료로 보기') + '</div>';
 }
 function cardHTML(it){
